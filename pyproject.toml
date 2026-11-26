@@ -1,0 +1,22 @@
+[project]
+name = "ml-notebook"
+version = "0.1.0"
+description = "First-principles ML implementations from scratch"
+readme = "README.md"
+authors = [
+    { name = "phyziyx" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+]
+
+[project.scripts]
+ml-notebook = "ml_notebook:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
